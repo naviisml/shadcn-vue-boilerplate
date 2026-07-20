@@ -1,0 +1,11 @@
+services:
+  vite:
+    image: node:22
+    working_dir: /app
+    volumes:
+      - ./:/app
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    ports:
+      - "${APP_PORT:-5173}:5173"
+    environment:
+      - HOST=${APP_URL:-0.0.0.0}

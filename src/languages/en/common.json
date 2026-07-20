@@ -1,0 +1,8 @@
+{
+  "delete": "Delete",
+  "create": "Create",
+  "edit": "Edit",
+  "draft": "Draft",
+  "created": "Created {date}",
+  "published": "Published {date}"
+}

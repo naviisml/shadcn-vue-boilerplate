@@ -1,0 +1,32 @@
+{
+  "type": {
+    "title": "Choose workspace type",
+    "heading": "What kind of workspace do you want to create?",
+    "description": "Select whether you’re setting up an workspace for a company or for yourself. You can always change this later."
+  },
+  "company": {
+    "title": "Company",
+    "heading": "Tell us about your company",
+    "description": "Enter your company details, such as name, branding, and industry. This helps us tailor your experience."
+  },
+  "tenant": {
+    "title": "Tenant",
+    "heading": "Set up your workspace",
+    "description": "Create a workspace where your team and clients can collaborate, manage domains, and access modules."
+  },
+  "domains": {
+    "title": "Domains",
+    "heading": "Connect your domain",
+    "description": "Add or connect a custom domain to make your platform accessible at your own web address."
+  },
+  "modules": {
+    "title": "Modules",
+    "heading": "Choose your modules",
+    "description": "Select which modules you want to enable. You can always adjust this later as your needs evolve."
+  },
+  "summary": {
+    "title": "Summary",
+    "heading": "Review and confirm",
+    "description": "Double-check your setup details before completing onboarding. You can make changes anytime after setup."
+  }
+}

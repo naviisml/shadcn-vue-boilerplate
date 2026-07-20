@@ -1,0 +1,14 @@
+{
+  "module": {
+    "authentication": {
+      "list": "Users"
+    },
+    "modules": {
+      "list": "Modules"
+    },
+    "workers": {
+      "sites": "Sites",
+      "integrations": "Integrations"
+    }
+  }
+}
